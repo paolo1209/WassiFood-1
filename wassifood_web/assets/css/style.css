@@ -1,0 +1,85 @@
+:root {
+  --wassi-primary: #ff7a1a;
+  --wassi-primary-dark: #e45e00;
+  --wassi-dark: #181827;
+  --wassi-muted: #6c757d;
+  --wassi-bg-soft: #fdf7f2;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background-color: var(--wassi-bg-soft);
+}
+
+.logo-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  display: inline-block;
+  background: linear-gradient(135deg, var(--wassi-primary), #ffbe6b);
+}
+
+.btn-primary,
+.btn-primary:focus,
+.btn-primary:active {
+  background-color: var(--wassi-primary);
+  border-color: var(--wassi-primary-dark);
+}
+
+.btn-primary:hover {
+  background-color: var(--wassi-primary-dark);
+  border-color: var(--wassi-primary-dark);
+}
+
+.badge-soft {
+  background-color: rgba(255, 122, 26, 0.12);
+  color: var(--wassi-primary-dark);
+}
+
+.card-restaurant:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0.75rem 1.5rem rgba(0,0,0,0.06);
+}
+
+.timeline-step {
+  position: relative;
+  padding-left: 2rem;
+}
+
+.timeline-step::before {
+  content: "";
+  position: absolute;
+  left: 0.7rem;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: rgba(0,0,0,0.08);
+}
+
+.timeline-step:last-child::before {
+  bottom: 1rem;
+}
+
+.timeline-badge {
+  position: absolute;
+  left: 0;
+  top: 0.1rem;
+  width: 1.2rem;
+  height: 1.2rem;
+  border-radius: 999px;
+  background: #fff;
+  border: 2px solid var(--wassi-primary);
+}
+
+.timeline-step.completed .timeline-badge {
+  background: var(--wassi-primary);
+}
+
+.timeline-step.completed .timeline-title {
+  color: var(--wassi-primary-dark);
+  font-weight: 600;
+}
+
+.timeline-title {
+  margin-left: 1.6rem;
+}
